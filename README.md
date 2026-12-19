@@ -1,5 +1,7 @@
 # SmartGate
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-smartgate-network-smartgate-workflows-257585e4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-smartgate-network-smartgate-workflows-257585e4)
+
 <p align="center">
   <a href="https://smartgate.network">
     <img src="https://smartgate.network/og.jpg" width="100%" alt="SmartGate — the intelligence layer between AI and the world">
